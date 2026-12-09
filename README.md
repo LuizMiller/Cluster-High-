@@ -1,8 +1,8 @@
-# 🧪 Projeto de Testes — Cluster High
+#  Projeto de Testes — Cluster High
 
 Este repositório reúne scripts, artefatos e estruturas de teste relacionados ao **Cluster High**, com foco em testes funcionais, verificação de conformidade com requisitos normativos e automação de testes em sistemas automotivos embarcados.
 
-## 📋 Escopo do Projeto
+##  Escopo do Projeto
 
 - **Produto-alvo:** Cluster High
 - **Áreas de teste:**
@@ -13,7 +13,7 @@ Este repositório reúne scripts, artefatos e estruturas de teste relacionados a
   - **Python:** scripts auxiliares para controle da execução, processamento de logs e geração de relatórios.
   - **Vector CANoe / vTESTstudio:** ambiente de desenvolvimento e execução de testes automatizados.
 
-## 📁 Estrutura do Repositório
+##  Estrutura do Repositório
 
 ```text
 Cluster-High/
@@ -27,14 +27,14 @@ Cluster-High/
 └── README.md
 ```
 
-## 🎯 Objetivos Técnicos
+##  Objetivos Técnicos
 
 - Organizar scripts e artefatos de teste.
 - Apoiar a verificação funcional de sistemas automotivos embarcados.
 - Automatizar atividades de execução e análise de testes.
 - Facilitar a rastreabilidade e a manutenção dos artefatos de teste.
 
-## 👨‍💻 Autor
+##  Autor
 
 **Luiz Miller França**
 
